@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  PGCP-AC | August 2026 Batch | CDAC ACTS, Pune
+  PGCP-AC | August 2026 Batch | CDAC ACTS, Kharghar
 </p>
 
 ---
 
 ## 📌 About This Repository
 
-This repository documents my learning journey through **Microsoft .NET Technologies** as part of the Post Graduate Certificate Programme in Advanced Computing (PGCP-AC) at CDAC ACTS, Pune.
+This repository documents my learning journey through **Microsoft .NET Technologies** as part of the Post Graduate Certificate Programme in Advanced Computing (PGCP-AC) at CDAC ACTS, Kharghar.
 
 It contains hands-on implementations, classroom exercises, coding examples and projects covering C# programming, .NET fundamentals, Object-Oriented Programming, ASP.NET Core MVC, Web APIs, Entity Framework Core and React integration.
 
@@ -32,7 +32,7 @@ The primary objective is to understand the concepts thoroughly by implementing t
 
 | Detail | Information |
 |---|---|
-| Institute | CDAC ACTS, Pune |
+| Institute | CDAC ACTS, Kharghar |
 | Programme | PGCP-AC |
 | Course | Microsoft .NET Technologies |
 | Batch | August 2026 |
