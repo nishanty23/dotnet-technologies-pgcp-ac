@@ -1,0 +1,15 @@
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\bin\Debug\net10.0\CSharpBasics.exe
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\bin\Debug\net10.0\CSharpBasics.deps.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\bin\Debug\net10.0\CSharpBasics.runtimeconfig.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\bin\Debug\net10.0\CSharpBasics.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\bin\Debug\net10.0\CSharpBasics.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.AssemblyInfoInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.AssemblyInfo.cs
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.csproj.CoreCompileInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.sourcelink.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\refint\CSharpBasics.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\CSharpBasics.genruntimeconfig.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\obj\Debug\net10.0\ref\CSharpBasics.dll
