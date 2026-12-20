@@ -1,4 +1,4 @@
-﻿using Assignment1;
+﻿/*using Assignment1;
 
 Console.WriteLine("===== ASSIGNMENT 1: TYPE CONVERSION =====");
 
@@ -65,3 +65,7 @@ switch (choice)
         Console.WriteLine("Invalid question number.");
         break;
 }
+*/
+using StringPracticals;
+
+StringOperations.Run();
