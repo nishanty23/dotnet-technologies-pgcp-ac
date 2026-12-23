@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Q1_StudentProfile/Q1_StudentProfile.csproj" />
+  <Project Path="Q2_BankAccount/Q2_BankAccount.csproj" />
+  <Project Path="Q3_ShapeHierarchy/Q3_ShapeHierarchy.csproj" />
+  <Project Path="Q4_Notifier/Q4_Notifier.csproj" />
+  <Project Path="Q5_SmartPrinter/Q5_SmartPrinter.csproj" />
+  <Project Path="Q6_VectorCalculator/Q6_VectorCalculator.csproj" />
+  <Project Path="Q7_StudentMarks/Q7_StudentMarks.csproj" />
+</Solution>

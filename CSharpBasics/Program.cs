@@ -137,7 +137,7 @@ class Program
     }
 }
 */
-
+/*
 public class BaseNotifier
 {
     public void send(string message)
@@ -182,3 +182,39 @@ class Program
         s1.send("Sub");
     }
 }
+*/
+/*
+interface IPrintable
+{
+    void Print();
+}
+interface IScannable : IPrintable
+{
+    void Scan();
+    void Preview()
+    {
+        Console.WriteLine("Default Preview");
+    }
+}
+
+class OfficePrinter : IScannable
+{
+    void Print()
+    {
+        Console.WriteLine("OfficePrinter");
+    }
+    public void Scan()
+    {
+        
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        OfficePrinter
+    }
+}
+*/
+

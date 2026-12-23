@@ -1,0 +1,15 @@
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\bin\Debug\net10.0\Q1_StudentProfile.exe
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\bin\Debug\net10.0\Q1_StudentProfile.deps.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\bin\Debug\net10.0\Q1_StudentProfile.runtimeconfig.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\bin\Debug\net10.0\Q1_StudentProfile.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\bin\Debug\net10.0\Q1_StudentProfile.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.AssemblyInfoInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.AssemblyInfo.cs
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.csproj.CoreCompileInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.sourcelink.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\refint\Q1_StudentProfile.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\Q1_StudentProfile.genruntimeconfig.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q1_StudentProfile\obj\Debug\net10.0\ref\Q1_StudentProfile.dll
