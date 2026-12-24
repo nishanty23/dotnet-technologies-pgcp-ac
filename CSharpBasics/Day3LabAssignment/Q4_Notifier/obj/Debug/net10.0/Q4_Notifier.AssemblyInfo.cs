@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Q4_Notifier")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+634bceccf8939a5810f02169ca2a862ba6c6de14")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5a4b4ec8bad822df24913094efc4085a78a80bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Q4_Notifier")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Q4_Notifier")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
