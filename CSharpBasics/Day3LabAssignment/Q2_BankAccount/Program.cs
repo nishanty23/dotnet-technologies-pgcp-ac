@@ -1,4 +1,5 @@
-﻿class BankAccount
+﻿/*
+class BankAccount
 {
     private static int totalAccounts = 0;
     public static string BankName{ get; private set; }
@@ -34,3 +35,4 @@ class Program
         Console.WriteLine($"Interest : {interest}");
     }
 }
+*/

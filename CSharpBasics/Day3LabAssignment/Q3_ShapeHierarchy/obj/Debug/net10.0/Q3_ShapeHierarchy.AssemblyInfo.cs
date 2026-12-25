@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Q3_ShapeHierarchy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e102aa858194636b0b8e1526f629966ed3fef766")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55db86d4ea6228aad382797de8eb5c4cdbf420e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Q3_ShapeHierarchy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Q3_ShapeHierarchy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\bin\Debug\net10.0\Q3_ShapeHierarchy.exe
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\bin\Debug\net10.0\Q3_ShapeHierarchy.deps.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\bin\Debug\net10.0\Q3_ShapeHierarchy.runtimeconfig.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\bin\Debug\net10.0\Q3_ShapeHierarchy.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\bin\Debug\net10.0\Q3_ShapeHierarchy.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.AssemblyInfoInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.AssemblyInfo.cs
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.csproj.CoreCompileInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.sourcelink.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\refint\Q3_ShapeHierarchy.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\Q3_ShapeHierarchy.genruntimeconfig.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q3_ShapeHierarchy\obj\Debug\net10.0\ref\Q3_ShapeHierarchy.dll
