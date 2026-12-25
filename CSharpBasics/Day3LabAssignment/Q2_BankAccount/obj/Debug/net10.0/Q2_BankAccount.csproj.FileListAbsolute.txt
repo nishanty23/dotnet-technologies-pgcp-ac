@@ -1,0 +1,15 @@
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\bin\Debug\net10.0\Q2_BankAccount.exe
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\bin\Debug\net10.0\Q2_BankAccount.deps.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\bin\Debug\net10.0\Q2_BankAccount.runtimeconfig.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\bin\Debug\net10.0\Q2_BankAccount.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\bin\Debug\net10.0\Q2_BankAccount.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.AssemblyInfoInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.AssemblyInfo.cs
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.csproj.CoreCompileInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.sourcelink.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\refint\Q2_BankAccount.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\Q2_BankAccount.genruntimeconfig.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q2_BankAccount\obj\Debug\net10.0\ref\Q2_BankAccount.dll

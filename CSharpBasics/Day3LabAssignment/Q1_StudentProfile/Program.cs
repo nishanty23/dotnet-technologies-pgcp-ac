@@ -1,4 +1,5 @@
-﻿class Student
+﻿/*
+class Student
 {
     private string name = string.Empty;
     private int marks;
@@ -67,3 +68,4 @@ class Program
         Console.WriteLine($"Grade = {st1.Grade}");
     }
 }
+*/
