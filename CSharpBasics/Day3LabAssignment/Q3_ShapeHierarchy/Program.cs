@@ -1,4 +1,5 @@
-﻿abstract class Shape
+﻿/*
+abstract class Shape
 {
     protected string Name{ get; set; }
     public abstract double CalculateArea();
@@ -44,3 +45,4 @@ class Program
         Console.WriteLine($"Circle Area : {shape2.CalculateArea():F2}");
     }
 }
+*/

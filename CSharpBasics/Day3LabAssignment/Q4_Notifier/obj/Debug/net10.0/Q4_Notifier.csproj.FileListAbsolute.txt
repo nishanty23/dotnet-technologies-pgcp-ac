@@ -1,0 +1,15 @@
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\bin\Debug\net10.0\Q4_Notifier.exe
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\bin\Debug\net10.0\Q4_Notifier.deps.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\bin\Debug\net10.0\Q4_Notifier.runtimeconfig.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\bin\Debug\net10.0\Q4_Notifier.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\bin\Debug\net10.0\Q4_Notifier.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.AssemblyInfoInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.AssemblyInfo.cs
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.csproj.CoreCompileInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.sourcelink.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\refint\Q4_Notifier.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\Q4_Notifier.genruntimeconfig.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q4_Notifier\obj\Debug\net10.0\ref\Q4_Notifier.dll
