@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Q5_SmartPrinter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4d0a0eaa02b939f8d5ee996cee13a2a0b3c1423")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8523388e8720e7f1260b8956c16bdafd449c2819")]
 [assembly: System.Reflection.AssemblyProductAttribute("Q5_SmartPrinter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Q5_SmartPrinter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

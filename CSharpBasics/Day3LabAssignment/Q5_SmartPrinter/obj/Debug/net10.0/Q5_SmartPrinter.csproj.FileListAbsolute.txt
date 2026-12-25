@@ -1,0 +1,15 @@
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\bin\Debug\net10.0\Q5_SmartPrinter.exe
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\bin\Debug\net10.0\Q5_SmartPrinter.deps.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\bin\Debug\net10.0\Q5_SmartPrinter.runtimeconfig.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\bin\Debug\net10.0\Q5_SmartPrinter.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\bin\Debug\net10.0\Q5_SmartPrinter.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.AssemblyInfoInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.AssemblyInfo.cs
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.csproj.CoreCompileInputs.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.sourcelink.json
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\refint\Q5_SmartPrinter.dll
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.pdb
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\Q5_SmartPrinter.genruntimeconfig.cache
+C:\Users\NISHANT\Downloads\CDAC\MS .NET\CSharpBasics\dotnet-technologies-pgcp-ac\CSharpBasics\Day3LabAssignment\Q5_SmartPrinter\obj\Debug\net10.0\ref\Q5_SmartPrinter.dll

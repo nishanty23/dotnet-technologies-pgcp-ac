@@ -1,4 +1,5 @@
-﻿class BaseNotifier
+﻿/*
+class BaseNotifier
 {
     public void Send(string message)
     {
@@ -47,3 +48,4 @@ class Program
         // reference does not expose this overloaded method.
     }
 }
+*/
