@@ -1,4 +1,5 @@
-﻿interface IPrintable
+﻿/*
+interface IPrintable
 {
     void Print();
 }
@@ -35,3 +36,4 @@ class Program
         scannable.Preview();
     }
 }
+*/
